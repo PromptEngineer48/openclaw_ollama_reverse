@@ -1,0 +1,27 @@
+# openclaw_ollama_reverse
+
+"models": {
+    "providers": {
+      "ollama": {
+        "baseUrl": "http://localhost:11434/v1",
+        "apiKey": "ollama-local",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3:8b",
+            "name": "qwen3:8b",
+            "reasoning": true,
+            "input": ["text"],
+            "contextWindow": 40000,
+            "maxTokens": 40000,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          },
+        ]
+      }
+    }
+  },
